@@ -1,5 +1,7 @@
 # mojo-toml
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 mojo-toml is a [TOML 1.1](https://toml.io/en/v1.1.0) serializer written in
 [Mojo](https://www.modular.com/mojo). The runtime and the code generator are
 Mojo. They do not wrap tomli, toml-rs, or any other C, C++, or Rust TOML
